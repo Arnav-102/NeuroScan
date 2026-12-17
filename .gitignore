@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+
+# Large binary weights (keep web/model.onnx or host via Releases)
+*.pth
+checkpoint.pth
+
+# Dataset (7,023 Kaggle MRI images — download via Kaggle CLI, do not commit)
+data/
+
+# Virtual Environments & Env
+venv/
+env/
+.env
+
+# IDE & Agent
+.vscode/
+.idea/
+.gemini/
